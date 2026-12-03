@@ -86,7 +86,7 @@
 <text x="291.3333333333333" y="510" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" text-anchor="start" fill="#5f5f5f" >pull requests</text>
 <text x="425.0" y="490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="url(#g)" >22</text>
 <text x="425.0" y="510" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" text-anchor="start" fill="#5f5f5f" >public repos</text>
-<text x="558.6666666666666" y="490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="url(#g)" >1d</text>
+<text x="558.6666666666666" y="490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="url(#g)" >0d</text>
 <text x="558.6666666666666" y="510" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" text-anchor="start" fill="#5f5f5f" >current streak</text>
 <text x="692.3333333333333" y="490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="url(#g)" >3d</text>
 <text x="692.3333333333333" y="510" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" text-anchor="start" fill="#5f5f5f" >longest streak</text>
@@ -461,6 +461,7 @@
 <rect x="752.5" y="588.5" width="10" height="10" fill="none" stroke="#2a2a2a"><title>2026-11-30: 0</title></rect>
 <rect x="752" y="602" width="11" height="11" fill="url(#d25)"><title>2026-12-01: 1</title></rect>
 <rect x="752.5" y="616.5" width="10" height="10" fill="none" stroke="#2a2a2a"><title>2026-12-02: 0</title></rect>
+<rect x="752.5" y="630.5" width="10" height="10" fill="none" stroke="#2a2a2a"><title>2026-12-03: 0</title></rect>
 <line x1="24" x2="826" y1="694" y2="694" stroke="#2a2a2a" stroke-dasharray="4 3"/>
 <text x="24" y="718" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" text-anchor="start" fill="#ededed" >rhythm</text>
 <text x="826" y="718" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="end" fill="#5f5f5f" >commits by month  |  by weekday</text>
