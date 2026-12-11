@@ -78,21 +78,21 @@
 <line x1="24" x2="826" y1="422" y2="422" stroke="#2a2a2a" stroke-dasharray="4 3"/>
 <text x="24" y="446" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" text-anchor="start" fill="#ededed" >overview</text>
 <text x="826" y="446" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="end" fill="#5f5f5f" >last 12 months</text>
-<text x="24.0" y="490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="url(#g)" >140</text>
+<text x="24.0" y="490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="url(#g)" >143</text>
 <text x="24.0" y="510" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" text-anchor="start" fill="#5f5f5f" >contributions</text>
-<text x="157.66666666666666" y="490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="url(#g)" >123</text>
+<text x="157.66666666666666" y="490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="url(#g)" >125</text>
 <text x="157.66666666666666" y="510" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" text-anchor="start" fill="#5f5f5f" >commits</text>
 <text x="291.3333333333333" y="490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="url(#g)" >11</text>
 <text x="291.3333333333333" y="510" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" text-anchor="start" fill="#5f5f5f" >pull requests</text>
-<text x="425.0" y="490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="url(#g)" >20</text>
+<text x="425.0" y="490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="url(#g)" >21</text>
 <text x="425.0" y="510" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" text-anchor="start" fill="#5f5f5f" >public repos</text>
-<text x="558.6666666666666" y="490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="url(#g)" >2d</text>
+<text x="558.6666666666666" y="490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="url(#g)" >3d</text>
 <text x="558.6666666666666" y="510" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" text-anchor="start" fill="#5f5f5f" >current streak</text>
 <text x="692.3333333333333" y="490" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="700" text-anchor="start" fill="url(#g)" >3d</text>
 <text x="692.3333333333333" y="510" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="400" text-anchor="start" fill="#5f5f5f" >longest streak</text>
 <line x1="24" x2="826" y1="534" y2="534" stroke="#2a2a2a" stroke-dasharray="4 3"/>
 <text x="24" y="558" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" text-anchor="start" fill="#ededed" >activity</text>
-<text x="826" y="558" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="end" fill="#5f5f5f" >140 contributions</text>
+<text x="826" y="558" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="end" fill="#5f5f5f" >143 contributions</text>
 <rect x="24.5" y="574.5" width="10" height="10" fill="none" stroke="#2a2a2a"><title>2025-12-07: 0</title></rect>
 <rect x="24.5" y="588.5" width="10" height="10" fill="none" stroke="#2a2a2a"><title>2025-12-08: 0</title></rect>
 <rect x="24.5" y="602.5" width="10" height="10" fill="none" stroke="#2a2a2a"><title>2025-12-09: 0</title></rect>
@@ -461,7 +461,8 @@
 <rect x="752.5" y="588.5" width="10" height="10" fill="none" stroke="#2a2a2a"><title>2026-12-07: 0</title></rect>
 <rect x="752.5" y="602.5" width="10" height="10" fill="none" stroke="#2a2a2a"><title>2026-12-08: 0</title></rect>
 <rect x="752" y="616" width="11" height="11" fill="url(#d25)"><title>2026-12-09: 2</title></rect>
-<rect x="752" y="630" width="11" height="11" fill="url(#d50)"><title>2026-12-10: 3</title></rect>
+<rect x="752" y="630" width="11" height="11" fill="url(#d50)"><title>2026-12-10: 4</title></rect>
+<rect x="752" y="644" width="11" height="11" fill="url(#d25)"><title>2026-12-11: 2</title></rect>
 <line x1="24" x2="826" y1="694" y2="694" stroke="#2a2a2a" stroke-dasharray="4 3"/>
 <text x="24" y="718" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" font-weight="700" text-anchor="start" fill="#ededed" >rhythm</text>
 <text x="826" y="718" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="400" text-anchor="end" fill="#5f5f5f" >commits by month  |  by weekday</text>
@@ -499,10 +500,10 @@
 <rect x="464" y="785" width="30" height="2" fill="#39d353"/>
 <text x="479.0" y="780" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#a1a1a1" >35</text>
 <text x="479.0" y="837" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#5f5f5f" >nov</text>
-<rect x="508" y="811" width="30" height="11" fill="#39d353" opacity=".28"/>
-<rect x="508" y="811" width="30" height="11" fill="url(#hatch)"/>
-<rect x="508" y="811" width="30" height="2" fill="#39d353"/>
-<text x="523.0" y="806" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#a1a1a1" >10</text>
+<rect x="508" y="808" width="30" height="14" fill="#39d353" opacity=".28"/>
+<rect x="508" y="808" width="30" height="14" fill="url(#hatch)"/>
+<rect x="508" y="808" width="30" height="2" fill="#39d353"/>
+<text x="523.0" y="803" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#a1a1a1" >13</text>
 <text x="523.0" y="837" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#5f5f5f" >dec</text>
 <line x1="572" x2="572" y1="734" y2="840" stroke="#2a2a2a" stroke-dasharray="4 3"/>
 <rect x="600" y="820" width="24" height="2" fill="#a78bfa" opacity=".28"/>
@@ -528,12 +529,12 @@
 <rect x="736" y="742" width="24" height="80" fill="#a78bfa" opacity=".28"/>
 <rect x="736" y="742" width="24" height="80" fill="url(#hatch)"/>
 <rect x="736" y="742" width="24" height="2" fill="#a78bfa"/>
-<text x="748.0" y="737" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#a1a1a1" >70</text>
+<text x="748.0" y="737" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#a1a1a1" >71</text>
 <text x="748.0" y="837" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#5f5f5f" >th</text>
-<rect x="770" y="803" width="24" height="19" fill="#a78bfa" opacity=".28"/>
-<rect x="770" y="803" width="24" height="19" fill="url(#hatch)"/>
-<rect x="770" y="803" width="24" height="2" fill="#a78bfa"/>
-<text x="782.0" y="798" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#a1a1a1" >17</text>
+<rect x="770" y="801" width="24" height="21" fill="#a78bfa" opacity=".28"/>
+<rect x="770" y="801" width="24" height="21" fill="url(#hatch)"/>
+<rect x="770" y="801" width="24" height="2" fill="#a78bfa"/>
+<text x="782.0" y="796" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#a1a1a1" >19</text>
 <text x="782.0" y="837" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="400" text-anchor="middle" fill="#5f5f5f" >fr</text>
 <rect x="804" y="820" width="24" height="2" fill="#a78bfa" opacity=".28"/>
 <rect x="804" y="820" width="24" height="2" fill="url(#hatch)"/>
